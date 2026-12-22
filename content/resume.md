@@ -1,4 +1,4 @@
 ---
-file: /uploads/resume.pdf
+file: /uploads/resume-new.pdf
 show_in_nav: true
 ---
