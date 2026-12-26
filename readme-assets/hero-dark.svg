@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" role="img" aria-label="Ansh A. Hedau — Cloud Computing, DevOps, Full-Stack Engineering">
+  <rect width="900" height="284" fill="none"/>
+
+  <!-- Eyebrow -->
+  <text x="2" y="34" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="500" fill="#86868b" letter-spacing="1.4">ANSH A. HEDAU  ·  PUNE, INDIA</text>
+
+  <!-- Two-line editorial display headline (Apple keynote restraint) -->
+  <text x="0" y="96" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f5f5f7" letter-spacing="-1.8">Cloud infrastructure.</text>
+  <text x="0" y="150" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#86868b" letter-spacing="-1.8">Built with restraint.</text>
+
+  <!-- Concise resume-matched summary -->
+  <text x="2" y="192" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#a1a1a6" letter-spacing="-0.15">B.Tech CSE (Cloud Computing) undergraduate, class of 2027.</text>
+  <text x="2" y="216" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#a1a1a6" letter-spacing="-0.15">Hands-on with AWS, Azure, Terraform, Docker, CI/CD, and full-stack web apps.</text>
+
+  <!-- Subtle minimal capability metadata -->
+  <text x="2" y="250" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" fill="#86868b" letter-spacing="0.4">AWS  /  Azure  /  Terraform  /  Docker  /  React  /  Node.js</text>
+
+  <!-- Right: minimal architectural isometric layer stack (4 crisp rounded plates) -->
+  <g transform="translate(650, 44)">
+    <!-- Soft radial shadow base on light mode / subtle rim on dark -->
+    <polygon points="116,184 220,136 116,88 12,136" fill="#161617" stroke="#2c2c2e" stroke-width="1"/>
+    <!-- Layer 4: Infrastructure -->
+    <g transform="translate(0, -18)">
+      <polygon points="116,180 218,133 116,86 14,133" fill="#161617" stroke="#2c2c2e" stroke-width="1.2"/>
+      <text x="116" y="162" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="600" fill="#86868b" letter-spacing="1.2">INFRASTRUCTURE</text>
+    </g>
+    <!-- Layer 3: Automation -->
+    <g transform="translate(0, -48)">
+      <polygon points="116,180 218,133 116,86 14,133" fill="#1c1c1e" stroke="#2c2c2e" stroke-width="1.2"/>
+      <text x="116" y="162" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="600" fill="#86868b" letter-spacing="1.2">CI/CD · IAC</text>
+    </g>
+    <!-- Layer 2: Cloud & API -->
+    <g transform="translate(0, -78)">
+      <polygon points="116,180 218,133 116,86 14,133" fill="#161617" stroke="#2c2c2e" stroke-width="1.2"/>
+      <text x="116" y="162" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="600" fill="#86868b" letter-spacing="1.2">CLOUD · API</text>
+    </g>
+    <!-- Layer 1: Product UI (accent outlined) -->
+    <g transform="translate(0, -108)">
+      <polygon points="116,180 218,133 116,86 14,133" fill="#1c1c1e" stroke="#2997ff" stroke-width="1.5"/>
+      <!-- Clean minimal grid ticks inside top plate -->
+      <line x1="76" y1="126" x2="156" y2="126" stroke="#2c2c2e" stroke-width="1" stroke-linecap="round"/>
+      <line x1="88" y1="138" x2="144" y2="138" stroke="#2997ff" stroke-opacity="0.55" stroke-width="1.2" stroke-linecap="round"/>
+      <circle cx="116" cy="114" r="3" fill="#2997ff"/>
+      <text x="116" y="162" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="8.2" font-weight="600" fill="#2997ff" letter-spacing="1.2">INTERFACE</text>
+    </g>
+  </g>
+
+  <!-- Crisp bottom hairline rule -->
+  <line x1="0" y1="283" x2="900" y2="283" stroke="#2c2c2e" stroke-width="1"/>
+</svg>
