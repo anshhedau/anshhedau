@@ -23,7 +23,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme-assets/activity-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="readme-assets/activity-light.svg" />
-  <img alt="Monthly GitHub contributions spline chart and public repository language breakdown" src="readme-assets/activity-light.svg" width="100%" />
+  <img alt="Monthly GitHub contributions spline chart and public repository language ring chart" src="readme-assets/activity-light.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/velocity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="readme-assets/velocity-light.svg" />
+  <img alt="Cumulative GitHub contribution growth curve and project domain mix" src="readme-assets/velocity-light.svg" width="100%" />
 </picture>
 
 <picture>

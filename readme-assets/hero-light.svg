@@ -1,48 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="272" viewBox="0 0 900 272" role="img" aria-label="Ansh A. Hedau — Cloud Computing, DevOps, Full-Stack Engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" role="img" aria-label="Ansh A. Hedau — Cloud Computing, DevOps, Full-Stack Engineering">
   <defs>
     <style>
-      @keyframes gentleFloat { 0%, 100% { transform: translate(0px, -96px); } 50% { transform: translate(0px, -101px); } }
-      .top-plate { animation: gentleFloat 5.5s ease-in-out infinite; }
+      @keyframes gentleFloat { 0%, 100% { transform: translate(0px, -96px); } 50% { transform: translate(0px, -102px); } }
+      .top-plate { animation: gentleFloat 5.6s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect x="0.75" y="0.75" width="898.5" height="270.5" rx="22" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="898.5" height="282.5" rx="22" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="1"/>
 
-  <!-- Eyebrow -->
-  <text x="42" y="48" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#86868b" letter-spacing="1.4">ANSH A. HEDAU  ·  PUNE, INDIA</text>
+  <!-- Left column x=42 (strict optical edge) -->
+  <text x="42" y="48" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#86868b" letter-spacing="1.5">ANSH A. HEDAU  ·  PUNE, INDIA</text>
 
-  <!-- Display headline -->
-  <text x="40" y="106" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#1d1d1f" letter-spacing="-1.6">Cloud infrastructure.</text>
-  <text x="40" y="156" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#86868b" letter-spacing="-1.6">Built with restraint.</text>
+  <text x="40" y="106" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#1d1d1f" letter-spacing="-1.65">Cloud infrastructure.</text>
+  <text x="40" y="156" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#86868b" letter-spacing="-1.65">Built with restraint.</text>
 
-  <!-- Concise summary -->
-  <text x="42" y="196" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="15" fill="#515154" letter-spacing="-0.1">B.Tech CSE (Cloud Computing) undergraduate, class of 2027.</text>
-  <text x="42" y="218" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="15" fill="#515154" letter-spacing="-0.1">AWS, Azure, Terraform, Docker, CI/CD, and full-stack web engineering.</text>
+  <text x="42" y="196" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#515154" letter-spacing="-0.12">B.Tech CSE (Cloud Computing) undergraduate, class of 2027.</text>
+  <text x="42" y="218" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#515154" letter-spacing="-0.12">Shipping production cloud systems, CI/CD pipelines, and full-stack web apps.</text>
 
-  <!-- Quiet stack line -->
-  <text x="42" y="246" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="500" fill="#86868b" letter-spacing="0.4">AWS  /  Azure  /  Terraform  /  Docker  /  React  /  Node.js</text>
+  <!-- Quiet bottom KPI strip (100% real) -->
+  <line x1="42" y1="238" x2="546" y2="238" stroke="#e5e5ea" stroke-width="1"/>
+  <g font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="0.3">
+    <text x="42" y="259" fill="#1d1d1f" font-weight="700">586<tspan fill="#86868b" font-weight="500"> contributions</tspan></text>
+    <text x="192" y="259" fill="#1d1d1f" font-weight="700">8<tspan fill="#86868b" font-weight="500"> shipped projects</tspan></text>
+    <text x="348" y="259" fill="#1d1d1f" font-weight="700">3<tspan fill="#86868b" font-weight="500"> internships</tspan></text>
+    <text x="462" y="259" fill="#1d1d1f" font-weight="700">6<tspan fill="#86868b" font-weight="500"> certs</tspan></text>
+  </g>
 
-  <!-- Right: minimal isometric 4-layer architecture graphic -->
-  <g transform="translate(632, 46)">
+  <!-- Right architectural stack centered optically at x=738 -->
+  <g transform="translate(622, 50)">
     <polygon points="116,184 218,137 116,90 14,137" fill="#ffffff" stroke="#e5e5ea" stroke-width="1"/>
     <g transform="translate(0, -14)">
       <polygon points="116,178 214,133 116,88 18,133" fill="#ffffff" stroke="#d2d2d7" stroke-width="1.1"/>
-      <text x="116" y="160" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" fill="#86868b" letter-spacing="1.1">INFRASTRUCTURE</text>
+      <text x="116" y="160" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" fill="#86868b" letter-spacing="1.2">INFRASTRUCTURE</text>
     </g>
     <g transform="translate(0, -42)">
       <polygon points="116,178 214,133 116,88 18,133" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="1.1"/>
-      <text x="116" y="160" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" fill="#86868b" letter-spacing="1.1">CI/CD · IAC</text>
+      <text x="116" y="160" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" fill="#86868b" letter-spacing="1.2">CI/CD · IAC</text>
     </g>
     <g transform="translate(0, -70)">
       <polygon points="116,178 214,133 116,88 18,133" fill="#ffffff" stroke="#d2d2d7" stroke-width="1.1"/>
-      <text x="116" y="160" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" fill="#86868b" letter-spacing="1.1">CLOUD · API</text>
+      <text x="116" y="160" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" fill="#86868b" letter-spacing="1.2">CLOUD · API</text>
     </g>
     <g class="top-plate" transform="translate(0, -98)">
-      <polygon points="116,178 214,133 116,88 18,133" fill="#ffffff" stroke="#0071e3" stroke-width="1.5"/>
+      <polygon points="116,178 214,133 116,88 18,133" fill="#ffffff" stroke="#0071e3" stroke-width="1.6"/>
       <line x1="76" y1="125" x2="156" y2="125" stroke="#d2d2d7" stroke-width="1" stroke-linecap="round"/>
-      <line x1="90" y1="136" x2="142" y2="136" stroke="#0071e3" stroke-opacity="0.6" stroke-width="1.3" stroke-linecap="round"/>
-      <circle cx="116" cy="113" r="3" fill="#0071e3"/>
-      <text x="116" y="160" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" fill="#0071e3" letter-spacing="1.1">INTERFACE</text>
+      <line x1="90" y1="136" x2="142" y2="136" stroke="#0071e3" stroke-opacity="0.65" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="116" cy="113" r="3.2" fill="#0071e3"/>
+      <text x="116" y="160" text-anchor="middle" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="7.8" font-weight="600" fill="#0071e3" letter-spacing="1.2">INTERFACE</text>
     </g>
   </g>
 </svg>

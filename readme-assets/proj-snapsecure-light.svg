@@ -1,18 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="442" height="214" viewBox="0 0 442 214" role="img" aria-label="SnapSecure">
-  <rect x="0.75" y="0.75" width="440.5" height="212.5" rx="20" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="1"/>
-  <text x="28" y="38" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#86868b" letter-spacing="1.0">CLOUD SECURITY · AWS</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="442" height="226" viewBox="0 0 442 226" role="img" aria-label="SnapSecure">
+  <rect x="0.75" y="0.75" width="440.5" height="224.5" rx="22" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="1"/>
 
-  <!-- Subtle tinted SF-style icon disc -->
-  <circle cx="394" cy="40" r="20" fill="#e9eff7"/>
-  <g transform="translate(380, 26)" fill="none" stroke="#0071e3" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+  <text x="28" y="40" font-family="'SF Mono', ui-monospace, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#86868b" letter-spacing="1.05">CLOUD SECURITY · AWS</text>
+
+  <!-- Optically aligned icon disc (right edge 414px) -->
+  <circle cx="394" cy="48" r="20" fill="#e8f1fc"/>
+  <g transform="translate(380, 34)" fill="none" stroke="#0071e3" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
     <path d="M14 2 L24 6 L24 13.5 C24 19.5 19.6 23.8 14 25.5 C8.4 23.8 4 19.5 4 13.5 L4 6 Z"/><path d="M10 13.5 L12.8 16.3 L18.2 10.7"/>
   </g>
 
-  <text x="28" y="76" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1d1d1f" letter-spacing="-0.5">SnapSecure</text>
-  <text x="28" y="110" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#515154" letter-spacing="-0.08">Cloud posture platform for continuous security</text>
-  <text x="28" y="130" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#515154" letter-spacing="-0.08">monitoring, compliance verification, and AWS</text>
-  <text x="28" y="150" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.4" fill="#515154" letter-spacing="-0.08">cost optimization under one console.</text>
-  <line x1="28" y1="168" x2="414" y2="168" stroke="#e5e5ea" stroke-width="1"/>
-  <text x="28" y="191" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#86868b">React · TypeScript · AWS SDK · Node.js</text>
-  <text x="414" y="191" text-anchor="end" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#0071e3">Visit ↗</text>
+  <text x="28" y="79" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#1d1d1f" letter-spacing="-0.5">SnapSecure</text>
+  <text x="28" y="114" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" fill="#515154" letter-spacing="-0.08">Cloud posture platform for continuous security</text>
+  <text x="28" y="135" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" fill="#515154" letter-spacing="-0.08">monitoring, compliance verification, and AWS</text>
+  <text x="28" y="156" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="13.5" fill="#515154" letter-spacing="-0.08">cost optimization under one console.</text>
+
+  <line x1="28" y1="176" x2="414" y2="176" stroke="#e5e5ea" stroke-width="1"/>
+  <text x="28" y="201" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#86868b">React · TypeScript · AWS SDK · Node.js</text>
+  <text x="414" y="201" text-anchor="end" font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', 'Inter', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0071e3">Visit ↗</text>
 </svg>
