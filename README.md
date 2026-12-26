@@ -17,15 +17,23 @@
   <a href="https://vicaragenurseries.co.uk/">Vicarage Nurseries ↗</a>
 </p>
 
-<br />
+<!-- ACTIVITY -->
+<h2>Activity</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/activity-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="readme-assets/activity-light.svg" />
+  <img alt="Monthly GitHub contributions spline chart and public repository language breakdown" src="readme-assets/activity-light.svg" width="100%" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/heatmap-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="readme-assets/heatmap-light.svg" />
+  <img alt="Rolling 52-week GitHub contribution heatmap" src="readme-assets/heatmap-light.svg" width="100%" />
+</picture>
 
 <!-- SELECTED WORK -->
-<a id="selected-work"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/sec-work-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="readme-assets/sec-work-light.svg" />
-  <img alt="Selected Work" src="readme-assets/sec-work-light.svg" width="100%" />
-</picture>
+<h2>Selected Work</h2>
 
 <p>
   <a href="https://secure.snapweaz.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="readme-assets/proj-snapsecure-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="readme-assets/proj-snapsecure-light.svg" /><img alt="SnapSecure — Cloud posture platform for continuous security monitoring, compliance verification, and AWS cost optimization." src="readme-assets/proj-snapsecure-light.svg" width="49.2%" /></picture></a>&nbsp;<a href="https://www.snapweaz.com"><picture><source media="(prefers-color-scheme: dark)" srcset="readme-assets/proj-snapweaz-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="readme-assets/proj-snapweaz-light.svg" /><img alt="SnapWeaz Website & CMS — Official 15+ page website with UI/UX, SEO, Decap CMS, DNS, SSL, and Terraform." src="readme-assets/proj-snapweaz-light.svg" width="49.2%" /></picture></a>
@@ -47,15 +55,8 @@
   <sub>Also shipped: <a href="https://vicaragenurseries.co.uk/">Vicarage Nurseries</a> &middot; <a href="https://www.laxmiprinters.com/">Laxmi Printers</a> &middot; Source: <a href="https://github.com/anshhedau/snapsecure">snapsecure</a> &middot; <a href="https://github.com/anshhedau/snapweaz">snapweaz</a> &middot; <a href="https://github.com/anshhedau/weazai">weazai</a></sub>
 </p>
 
-<br />
-
 <!-- EXPERIENCE -->
-<a id="experience"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/sec-exp-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="readme-assets/sec-exp-light.svg" />
-  <img alt="Experience" src="readme-assets/sec-exp-light.svg" width="100%" />
-</picture>
+<h2>Experience</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme-assets/experience-dark.svg" />
@@ -63,15 +64,8 @@
   <img alt="Experience: Vicarage Nurseries (DevOps & Web Development Intern, May–Nov 2026), SnapWeaz (DevOps Intern, Jan–Jul 2026), SnapWeaz (Tech and Design Intern, May–Nov 2025)." src="readme-assets/experience-light.svg" width="100%" />
 </picture>
 
-<br />
-
 <!-- TECHNICAL SKILLS -->
-<a id="skills"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/sec-skills-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="readme-assets/sec-skills-light.svg" />
-  <img alt="Technical Skills" src="readme-assets/sec-skills-light.svg" width="100%" />
-</picture>
+<h2>Technical Skills</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme-assets/skills-dark.svg" />
@@ -79,15 +73,8 @@
   <img alt="Technical Skills: Languages (Python, TypeScript, JavaScript, PHP, HTML, CSS), Cloud & DevOps (AWS, Azure, Terraform, Docker, Linux, Git, GitHub, GitHub Actions, CI/CD, DNS, SSL), Web & Databases (React, Node.js, Express.js, Tailwind CSS, MySQL, MongoDB), Tools & Platforms (Netlify, Decap CMS, Netlify Identity, OpenCV, Tesseract OCR, Figma, UI/UX Design, SEO)." src="readme-assets/skills-light.svg" width="100%" />
 </picture>
 
-<br />
-
 <!-- EDUCATION & CERTIFICATIONS -->
-<a id="credentials"></a>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/sec-creds-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="readme-assets/sec-creds-light.svg" />
-  <img alt="Education & Certifications" src="readme-assets/sec-creds-light.svg" width="100%" />
-</picture>
+<h2>Education &amp; Certifications</h2>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="readme-assets/credentials-dark.svg" />
@@ -112,11 +99,5 @@
   <p><b>Certifications</b> — Cloud Computing Essentials with Azure Management (Microsoft, Nov 2026) · Fundamentals of Project Planning and Management (UVA, Nov 2026) · DevOps on AWS and Project Management (Coursera, 2026) · AWS Cloud Practitioner Essentials (AWS, 2026) · Geodata Processing using Python and Machine Learning (IIRS, ISRO, 2025) · Building a MERN Application using Next.js (Coursera, 2024)</p>
 </details>
 
-<br />
-
-<!-- FOOTER -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="readme-assets/footer-light.svg" />
-  <img alt="Ansh A. Hedau · Pune, India — Cloud · DevOps · Full-Stack" src="readme-assets/footer-light.svg" width="100%" />
-</picture>
+<hr />
+<p align="center"><sub>Ansh A. Hedau &nbsp;&middot;&nbsp; Pune, India &nbsp;&middot;&nbsp; Cloud &middot; DevOps &middot; Full-Stack</sub></p>
