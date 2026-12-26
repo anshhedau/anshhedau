@@ -1,8 +1,8 @@
 <!-- HERO -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="readme-assets/hero-light.svg" />
-  <img alt="Ansh A. Hedau — Cloud infrastructure. Built with restraint. B.Tech CSE (Cloud Computing) undergraduate, class of 2027." src="readme-assets/hero-light.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="readme-assets/hero-v2-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="readme-assets/hero-v2-light.svg" />
+  <img alt="Ansh A. Hedau — Cloud Computing, DevOps, Full-Stack Engineering. 586 contributions, 8 shipped builds, 3 internships, 6 certifications." src="readme-assets/hero-v2-light.svg" width="100%" />
 </picture>
 
 <p>
