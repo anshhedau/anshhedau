@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="198" viewBox="0 0 900 198" role="img" aria-label="Certifications">
+  <defs>
+    <linearGradient id="cert-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070716"/>
+      <stop offset="50%" stop-color="#0d0e28"/>
+      <stop offset="100%" stop-color="#131136"/>
+    </linearGradient>
+    <linearGradient id="cert-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="cert-shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.09"/>
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="cert-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#ddd6fe"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="cert-glow1" cx="15%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cert-glow2" cx="86%" cy="35%" r="48%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cert-glow3" cx="65%" cy="95%" r="45%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="cert-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#818cf8" fill-opacity="0.14"/>
+    </pattern>
+    <filter id="cert-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    </defs>
+  <rect x="2" y="2" width="896" height="194" rx="20" fill="url(#cert-bg)" stroke="url(#cert-border)" stroke-width="1.3"/>
+  <rect x="2" y="2" width="896" height="194" rx="20" fill="url(#cert-dots)"/>
+  <rect x="2" y="2" width="896" height="194" rx="20" fill="url(#cert-glow1)"/>
+  <rect x="2" y="2" width="896" height="194" rx="20" fill="url(#cert-glow2)"/>
+  <g><rect x="18" y="18" width="424" height="74" rx="14" fill="#101230" fill-opacity="0.92" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="1.1"/><rect x="32" y="33" width="48" height="44" rx="11" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.52" stroke-width="1"/><text x="56" y="59" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#fbbf24">AWS</text><text x="94" y="48" font-family="'Inter', 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">AWS Cloud Practitioner Essentials</text><text x="94" y="68" font-family="'Inter', 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Amazon Web Services</text><rect x="320" y="62" width="108" height="19" rx="6" fill="#090a1f" stroke="#fbbf24" stroke-opacity="0.34" stroke-width="0.9"/><text x="374" y="74.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" font-weight="700" fill="#fbbf24" letter-spacing="0.5">CLOUD FOUNDATIONS</text></g><g><rect x="458" y="18" width="424" height="74" rx="14" fill="#101230" fill-opacity="0.92" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.1"/><rect x="472" y="33" width="48" height="44" rx="11" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.52" stroke-width="1"/><text x="496" y="59" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#38bdf8">OPS</text><text x="534" y="48" font-family="'Inter', 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">DevOps on AWS &amp; Project Mgmt</text><text x="534" y="68" font-family="'Inter', 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">AWS · Cloud &amp; Delivery</text><rect x="760" y="62" width="108" height="19" rx="6" fill="#090a1f" stroke="#38bdf8" stroke-opacity="0.34" stroke-width="0.9"/><text x="814" y="74.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" font-weight="700" fill="#38bdf8" letter-spacing="0.5">DEVOPS &amp; AGILE</text></g><g><rect x="18" y="106" width="424" height="74" rx="14" fill="#101230" fill-opacity="0.92" stroke="#a78bfa" stroke-opacity="0.32" stroke-width="1.1"/><rect x="32" y="121" width="48" height="44" rx="11" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.52" stroke-width="1"/><text x="56" y="147" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#a78bfa">ISRO</text><text x="94" y="136" font-family="'Inter', 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Geodata Processing: Python &amp; ML</text><text x="94" y="156" font-family="'Inter', 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">ISRO – IIRS</text><rect x="320" y="150" width="108" height="19" rx="6" fill="#090a1f" stroke="#a78bfa" stroke-opacity="0.34" stroke-width="0.9"/><text x="374" y="162.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" font-weight="700" fill="#a78bfa" letter-spacing="0.5">SPACE &amp; AI/ML</text></g><g><rect x="458" y="106" width="424" height="74" rx="14" fill="#101230" fill-opacity="0.92" stroke="#34d399" stroke-opacity="0.32" stroke-width="1.1"/><rect x="472" y="121" width="48" height="44" rx="11" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.52" stroke-width="1"/><text x="496" y="147" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="800" fill="#34d399">WEB</text><text x="534" y="136" font-family="'Inter', 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Website Development</text><text x="534" y="156" font-family="'Inter', 'Space Grotesk', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94a3b8">Infosys</text><rect x="760" y="150" width="108" height="19" rx="6" fill="#090a1f" stroke="#34d399" stroke-opacity="0.34" stroke-width="0.9"/><text x="814" y="162.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.6" font-weight="700" fill="#34d399" letter-spacing="0.5">WEB ENGINEERING</text></g>
+</svg>
